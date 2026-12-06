@@ -2,7 +2,7 @@
 
 A lightweight, browser-based password manager built with vanilla HTML, CSS, and JavaScript. It encrypts the vault in the browser and stores the encrypted data in browser local storage. No custom backend is required.
 
- > **Status:** Personal learning project. It has not undergone an independent security audit and should not be treated as a production-grade password manager.
+> **Status:** Personal learning project. It has not undergone an independent security audit and should not be treated as a production-grade password manager.
 >
 > **Repository status:** The application source, `Vault.html`, has not yet been added to this GitHub repository. Until it is uploaded, cloning the repository alone will not run the app.
 
