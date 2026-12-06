@@ -14,9 +14,13 @@ Before submitting a pull request:
 
 - Test vault creation with matching and non-matching master-password confirmation.
 - Test unlock with the correct and incorrect master password.
+- Test failed-unlock throttling, including persistence after reloading the page.
 - Test adding, editing, deleting, and searching entries.
 - Test password generation at different lengths.
 - Test reveal, copy, and best-effort clipboard clearing behavior.
+- Test encrypted backup export and import, including a wrong backup password and cancelling replacement.
+- Test master-password change, then verify that the old password fails and the new password succeeds.
+- Test the breach check with a known test password and verify that the request uses the Pwned Passwords range API.
 - Test inactivity auto-lock and page-hidden auto-lock.
 - Check the browser console for errors.
 - Review any new network requests and the data they transmit.
